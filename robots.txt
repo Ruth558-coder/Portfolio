@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Block common non-content paths
+Disallow: /_*
+Disallow: /admin
+Disallow: /private
+
+# Allow search engines to crawl the portfolio
+Allow: /
+Allow: /projects
+Allow: /about
+Allow: /skills
+Allow: /contact
+
+# Crawl delay (optional, be nice to servers)
+Crawl-delay: 1
